@@ -1,0 +1,867 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>DEGREY VIETNAM — Saigon Streetwear Flagship &amp; Ad Films FW26</title>
+    <meta
+      name="description"
+      content="DEGREY Vietnam — Saigon Streetwear Flagship. Trải nghiệm bộ sưu tập Waffle Metal, Athlete Denim & Powerload 900D kèm video quảng cáo riêng cho từng sản phẩm."
+    />
+
+    <!-- Google Fonts with crisp Vietnamese diacritics -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,400&family=JetBrains+Mono:wght@400;500;600&family=Oswald:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- RemixIcon -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/remixicon@4.5.0/fonts/remixicon.css"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <!-- Subtle Film Grain Overlay -->
+    <div class="film-grain" aria-hidden="true"></div>
+
+    <!-- Cinematic Fast Preloader -->
+    <div id="preloader" class="preloader" aria-hidden="true">
+      <div class="preloader-inner">
+        <div class="preloader-top">
+          <span class="mono-tag">SAIGON STREETWEAR ARCHIVE</span>
+          <span class="mono-tag">EST. 2016 — FW26</span>
+        </div>
+        <div class="preloader-brand">
+          <span class="preloader-logo">DEGREY</span>
+          <span id="preloader-count" class="preloader-count">00</span>
+        </div>
+        <div class="preloader-bar-wrap">
+          <div id="preloader-bar" class="preloader-bar"></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Floating Navigation Header -->
+    <header id="site-header" class="site-header">
+      <div class="header-inner">
+        <a href="#hero" class="brand-mark" data-cursor="TOP">
+          <span class="brand-dot"></span>
+          <span class="brand-name">DEGREY</span>
+          <span class="brand-sub">VN®</span>
+        </a>
+
+        <nav class="main-nav" aria-label="Điều hướng chính">
+          <a href="#ad-reels" class="nav-link">VIDEO QC TỪNG SP</a>
+          <a href="#catalog" class="nav-link">SẢN PHẨM</a>
+          <a href="#capsules" class="nav-link">BỘ SƯU TẬP</a>
+          <a href="#dna" class="nav-link">THƯƠNG HIỆU</a>
+        </nav>
+
+        <div class="header-actions">
+          <button
+            id="sound-toggle"
+            class="icon-pill"
+            type="button"
+            title="Bật/tắt hiệu ứng âm thanh tương tác"
+            aria-label="Âm thanh tương tác"
+          >
+            <i class="ri-volume-mute-line" id="sound-icon"></i>
+            <span class="pill-text">SFX</span>
+          </button>
+
+          <button
+            id="cart-open-btn"
+            class="cart-pill magnetic"
+            type="button"
+            data-cursor="GIỎ"
+          >
+            <i class="ri-shopping-bag-3-line"></i>
+            <span>GIỎ HÀNG</span>
+            <span id="cart-count" class="cart-badge">0</span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main id="smooth-content">
+      <!-- ==================== HERO WITH LIVE CAMPAIGN FILM ==================== -->
+      <section id="hero" class="hero-section">
+        <div class="hero-media-wrap">
+          <video
+            id="hero-video"
+            class="hero-video"
+            src="assets/videos/hero-campaign.mp4"
+            autoplay
+            muted
+            loop
+            playsinline
+            preload="auto"
+          ></video>
+          <div class="hero-vignette"></div>
+          <div class="hero-grid-lines" aria-hidden="true">
+            <span></span><span></span><span></span><span></span>
+          </div>
+        </div>
+
+        <div class="hero-content container">
+          <div class="hero-meta-row">
+            <div class="live-pill">
+              <span class="pulse-dot"></span>
+              <span>CAMPAIGN FILM 2026 // 12 PRODUCT AD REELS</span>
+            </div>
+            <div class="mono-tag hero-coords">
+              10.7769° N, 106.7009° E — SAIGON
+            </div>
+          </div>
+
+          <div class="hero-headline-wrap">
+            <h1 class="hero-title">
+              <span class="line-mask"><span class="line-inner">DEGREY</span></span>
+              <span class="line-mask">
+                <span class="line-inner hero-title-outline">STREETWEAR</span>
+              </span>
+              <span class="line-mask">
+                <span class="line-inner hero-title-accent">ARCHIVE FW26</span>
+              </span>
+            </h1>
+            <p class="hero-lead">
+              Tái định nghĩa phong cách đường phố Sài Gòn với chất liệu Waffle
+              320GSM, Athlete Denim 14oz và Balo Tarpaulin 900D — khám phá
+              <strong>video quảng cáo riêng cho từng sản phẩm</strong>.
+            </p>
+          </div>
+
+          <div class="hero-bottom-bar">
+            <div class="hero-cta-group">
+              <a
+                href="#ad-reels"
+                class="btn-primary magnetic"
+                data-cursor="XEM QC"
+              >
+                <i class="ri-play-circle-fill"></i>
+                <span>XEM VIDEO QUẢNG CÁO TỪNG SP</span>
+              </a>
+              <a
+                href="#catalog"
+                class="btn-outline magnetic"
+                data-cursor="MUA NGAY"
+              >
+                <span>KHÁM PHÁ 12 SẢN PHẨM</span>
+                <i class="ri-arrow-right-up-line"></i>
+              </a>
+            </div>
+
+            <div class="hero-controls">
+              <button
+                id="hero-play-toggle"
+                class="hero-vid-btn"
+                type="button"
+                aria-label="Phát hoặc tạm dừng video nền"
+              >
+                <i class="ri-pause-mini-fill" id="hero-play-icon"></i>
+                <span id="hero-play-label">ĐANG PHÁT FILM</span>
+              </button>
+              <a href="#ad-reels" class="scroll-cue">
+                <span>CUỘN KHÁM PHÁ</span>
+                <i class="ri-arrow-down-line"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================== DUAL KINETIC MARQUEE ==================== -->
+      <section class="marquee-band" aria-label="Thông điệp thương hiệu">
+        <div class="marquee-track">
+          <div class="marquee-content">
+            <span>DEGREY VIETNAM</span><span class="sep">✦</span>
+            <span>WAFFLE METAL SERIES</span><span class="sep">✦</span>
+            <span>ATHLETE BAGGY DENIM</span><span class="sep">✦</span>
+            <span>POWERLOAD 900D TARPAULIN</span><span class="sep">✦</span>
+            <span>12 VIDEO QUẢNG CÁO ĐỘC QUYỀN</span><span class="sep">✦</span>
+            <span>SAIGON STREETWEAR EST.2016</span><span class="sep">✦</span>
+          </div>
+          <div class="marquee-content" aria-hidden="true">
+            <span>DEGREY VIETNAM</span><span class="sep">✦</span>
+            <span>WAFFLE METAL SERIES</span><span class="sep">✦</span>
+            <span>ATHLETE BAGGY DENIM</span><span class="sep">✦</span>
+            <span>POWERLOAD 900D TARPAULIN</span><span class="sep">✦</span>
+            <span>12 VIDEO QUẢNG CÁO ĐỘC QUYỀN</span><span class="sep">✦</span>
+            <span>SAIGON STREETWEAR EST.2016</span><span class="sep">✦</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================== INTERACTIVE AD REELS THEATRE (PER-PRODUCT VIDEO COMMERCIALS) ==================== -->
+      <section id="ad-reels" class="reels-section section-pad">
+        <div class="container">
+          <div class="section-head reveal-block">
+            <div>
+              <div class="eyebrow">
+                <span class="eyebrow-index">01</span>
+                <span>COMMERCIAL REEL THEATRE</span>
+              </div>
+              <h2 class="section-title">
+                VIDEO QUẢNG CÁO <span class="text-accent">TỪNG SẢN PHẨM</span>
+              </h2>
+            </div>
+            <div class="section-head-right">
+              <p class="section-desc">
+                Mỗi sản phẩm DEGREY có một thước phim quảng cáo riêng thể hiện
+                phom dáng, chất liệu và nhiều góc chụp thật. Chọn trực tiếp bên
+                dưới để xem và đặt mua ngay.
+              </p>
+              <div class="reel-top-controls">
+                <button id="reel-auto-btn" class="toggle-chip active" type="button">
+                  <span class="chip-dot"></span>
+                  <span>Tự chuyển video</span>
+                </button>
+                <div class="reel-nav-arrows">
+                  <button
+                    id="reel-prev-btn"
+                    class="circle-btn magnetic"
+                    type="button"
+                    aria-label="Video trước"
+                  >
+                    <i class="ri-arrow-left-line"></i>
+                  </button>
+                  <span id="reel-counter" class="mono-counter">01 / 12</span>
+                  <button
+                    id="reel-next-btn"
+                    class="circle-btn magnetic"
+                    type="button"
+                    aria-label="Video tiếp theo"
+                  >
+                    <i class="ri-arrow-right-line"></i>
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Main Split Cinema Theatre -->
+          <div class="reel-theatre reveal-block">
+            <!-- Left: Vertical Commercial Video Player -->
+            <div class="reel-stage-col">
+              <div class="reel-stage-frame" data-cursor="PLAY / PAUSE">
+                <video
+                  id="reel-main-video"
+                  class="reel-main-video"
+                  autoplay
+                  muted
+                  playsinline
+                  preload="auto"
+                ></video>
+
+                <div class="reel-stage-hud">
+                  <div class="reel-hud-top">
+                    <span class="live-pill small">
+                      <span class="pulse-dot"></span>
+                      <span id="reel-hud-badge">BEST SELLER</span>
+                    </span>
+                    <button
+                      id="reel-fullscreen-btn"
+                      class="hud-icon-btn"
+                      type="button"
+                      title="Mở chế độ Cinema toàn màn hình"
+                    >
+                      <i class="ri-fullscreen-line"></i>
+                    </button>
+                  </div>
+                </div>
+              </div>
+
+              <div class="reel-transport-bar">
+                <button
+                  id="reel-play-btn"
+                  class="hud-play-btn"
+                  type="button"
+                  aria-label="Phát/Tạm dừng"
+                >
+                  <i class="ri-pause-fill" id="reel-play-icon"></i>
+                </button>
+                <div class="reel-progress-wrap" id="reel-progress-wrap">
+                  <div id="reel-progress-fill" class="reel-progress-fill"></div>
+                </div>
+                <span id="reel-time-label" class="mono-time">00:00</span>
+              </div>
+            </div>
+
+            <!-- Right: Synchronized Commercial Product Dossier -->
+            <div class="reel-info-col">
+              <div class="reel-info-top">
+                <div class="reel-tags">
+                  <span id="reel-category" class="spec-pill">ÁO</span>
+                  <span id="reel-sku" class="mono-tag">SKU: TEEWAFTRUE</span>
+                </div>
+                <h3 id="reel-title" class="reel-product-title">
+                  Áo thun DEGREY True North WAFFLE Tee Black
+                </h3>
+                <p id="reel-spec" class="reel-spec-line">
+                  WAFFLE 320GSM • BOXY OVERSIZE
+                </p>
+                <p id="reel-tagline" class="reel-tagline">
+                  Cấu trúc vải tổ ong dày dặn, giữ form sắc nét cả ngày.
+                </p>
+
+                <div class="reel-price-row">
+                  <span id="reel-price" class="price-now">430.000₫</span>
+                  <span id="reel-compare" class="price-old">540.000₫</span>
+                  <span id="reel-discount" class="discount-tag">-20%</span>
+                </div>
+              </div>
+
+              <!-- Multi-angle Real Photo Strip -->
+              <div class="reel-gallery-block">
+                <div class="mini-label">GÓC CHỤP THỰC TẾ TRONG VIDEO</div>
+                <div id="reel-thumbs" class="reel-thumbs"></div>
+              </div>
+
+              <!-- Size Selector & Instant Buy -->
+              <div class="reel-buy-block">
+                <div class="size-header">
+                  <span class="mini-label">CHỌN KÍCH CỠ</span>
+                  <span class="mono-tag">FORM OVERSIZE CHUẨN DEGREY</span>
+                </div>
+                <div id="reel-sizes" class="size-pills"></div>
+
+                <div class="reel-cta-row">
+                  <button
+                    id="reel-add-cart"
+                    class="btn-primary full magnetic"
+                    type="button"
+                    data-cursor="THÊM GIỎ"
+                  >
+                    <i class="ri-shopping-bag-3-fill"></i>
+                    <span>THÊM VÀO GIỎ HÀNG</span>
+                  </button>
+                  <button
+                    id="reel-open-modal"
+                    class="btn-outline"
+                    type="button"
+                  >
+                    <i class="ri-movie-2-line"></i>
+                    <span>CHI TIẾT</span>
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- 12-Product Commercial Filmstrip Selector -->
+          <div class="filmstrip-wrap reveal-block">
+            <div class="filmstrip-header">
+              <span class="mini-label">CHỌN VIDEO QUẢNG CÁO CỦA TỪNG SẢN PHẨM (12 PHIM)</span>
+              <span class="mono-tag">CLICK ĐỂ CHUYỂN NGAY</span>
+            </div>
+            <div id="reel-filmstrip" class="reel-filmstrip"></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================== INTERACTIVE PRODUCT CATALOG (HOVER TO PLAY AD) ==================== -->
+      <section id="catalog" class="catalog-section section-pad">
+        <div class="container">
+          <div class="section-head reveal-block">
+            <div>
+              <div class="eyebrow">
+                <span class="eyebrow-index">02</span>
+                <span>INTERACTIVE ARCHIVE STORE</span>
+              </div>
+              <h2 class="section-title">
+                BỘ SƯU TẬP <span class="text-accent">DEGREY FW26</span>
+              </h2>
+            </div>
+            <p class="section-desc">
+              Rê chuột vào bất kỳ sản phẩm nào để phát ngay
+              <strong>video quảng cáo riêng</strong>, hoặc bật chế độ phát đồng
+              loạt để xem toàn bộ Lookbook chuyển động.
+            </p>
+          </div>
+
+          <!-- Sticky Filter & Control Toolbar -->
+          <div class="catalog-toolbar reveal-block">
+            <div class="filter-tabs" role="tablist" aria-label="Lọc danh mục">
+              <button class="filter-tab active" data-cat="all" role="tab">
+                TẤT CẢ <span class="tab-count">12</span>
+              </button>
+              <button class="filter-tab" data-cat="ao" role="tab">
+                ÁO <span class="tab-count">6</span>
+              </button>
+              <button class="filter-tab" data-cat="quan" role="tab">
+                QUẦN <span class="tab-count">4</span>
+              </button>
+              <button class="filter-tab" data-cat="balo" role="tab">
+                BALO <span class="tab-count">2</span>
+              </button>
+            </div>
+
+            <div class="toolbar-right">
+              <div class="search-box">
+                <i class="ri-search-2-line"></i>
+                <input
+                  id="catalog-search"
+                  type="search"
+                  placeholder="Tìm Waffle, Denim, Balo..."
+                  aria-label="Tìm kiếm sản phẩm"
+                />
+              </div>
+
+              <select id="catalog-sort" class="sort-select" aria-label="Sắp xếp">
+                <option value="featured">Nổi bật nhất</option>
+                <option value="price-asc">Giá: Thấp → Cao</option>
+                <option value="price-desc">Giá: Cao → Thấp</option>
+                <option value="discount">Giảm giá sâu nhất</option>
+              </select>
+
+              <button
+                id="play-all-videos-btn"
+                class="toggle-chip"
+                type="button"
+                title="Phát đồng loạt video quảng cáo trên tất cả thẻ sản phẩm"
+              >
+                <i class="ri-play-list-2-fill"></i>
+                <span>Phát tất cả Video</span>
+              </button>
+            </div>
+          </div>
+
+          <!-- Product Grid -->
+          <div id="product-grid" class="product-grid"></div>
+        </div>
+      </section>
+
+      <!-- ==================== SCROLL-DRIVEN EDITORIAL CAPSULES (GSAP SCROLLTRIGGER) ==================== -->
+      <section id="capsules" class="capsules-section section-pad">
+        <div class="giant-scroll-watermark" aria-hidden="true">
+          <div id="watermark-text" class="watermark-text">
+            DEGREY SAIGON • WAFFLE 320GSM • ATHLETE DENIM • POWERLOAD 900D •
+          </div>
+        </div>
+
+        <div class="container">
+          <div class="section-head reveal-block">
+            <div>
+              <div class="eyebrow">
+                <span class="eyebrow-index">03</span>
+                <span>EDITORIAL CAPSULE STORIES</span>
+              </div>
+              <h2 class="section-title">
+                3 DÒNG CHẤT LIỆU <span class="text-accent">ĐẶC TRƯNG</span>
+              </h2>
+            </div>
+            <p class="section-desc">
+              Mỗi dòng sản phẩm được nghiên cứu tỉ mỉ về định lượng vải, phần
+              cứng kim loại và phom dáng dành riêng cho khí hậu &amp; nhịp sống
+              đường phố Việt Nam.
+            </p>
+          </div>
+
+          <div class="capsules-stack">
+            <!-- Capsule 01 -->
+            <article class="capsule-card reveal-block" data-capsule-cat="ao">
+              <div class="capsule-media">
+                <video
+                  class="capsule-video"
+                  src="assets/videos/p03-ad.mp4"
+                  autoplay
+                  muted
+                  loop
+                  playsinline
+                ></video>
+                <div class="capsule-index">01</div>
+              </div>
+              <div class="capsule-body">
+                <span class="spec-pill">CAPSULE 01 // TOPS</span>
+                <h3 class="capsule-title">WAFFLE &amp; METAL LOGO SERIES</h3>
+                <p class="capsule-text">
+                  Vải dệt tổ ong Waffle 320GSM thoáng khí nhưng cực kỳ đứng form,
+                  kết hợp logo kim loại đúc nguyên khối và phối lưới Mesh Waffle
+                  RAM / IRON đậm tinh thần cyber-streetwear.
+                </p>
+                <ul class="capsule-specs">
+                  <li><strong>320 GSM</strong> Định lượng Waffle cao cấp</li>
+                  <li><strong>METAL</strong> Hardware đúc sắc nét, chống gỉ</li>
+                  <li><strong>BOXY FIT</strong> Phom rộng vai đặc trưng DEGREY</li>
+                </ul>
+                <button
+                  class="btn-outline capsule-jump-btn"
+                  data-cat="ao"
+                  type="button"
+                >
+                  <span>XEM DÒNG ÁO (6 SẢN PHẨM)</span>
+                  <i class="ri-arrow-right-line"></i>
+                </button>
+              </div>
+            </article>
+
+            <!-- Capsule 02 -->
+            <article class="capsule-card reverse reveal-block" data-capsule-cat="quan">
+              <div class="capsule-media">
+                <video
+                  class="capsule-video"
+                  src="assets/videos/p07-ad.mp4"
+                  autoplay
+                  muted
+                  loop
+                  playsinline
+                ></video>
+                <div class="capsule-index">02</div>
+              </div>
+              <div class="capsule-body">
+                <span class="spec-pill">CAPSULE 02 // BOTTOMS</span>
+                <h3 class="capsule-title">ATHLETE DENIM &amp; POLY GOAT</h3>
+                <p class="capsule-text">
+                  Từ quần Jean Baggy &amp; Wide Leg Athlete wash thủ công 14oz đến
+                  Jorts Denim ngang gối và quần Track Pants Poly GOAT 2 lớp — tạo
+                  tỷ lệ silhouette phóng khoáng chuẩn runway đường phố.
+                </p>
+                <ul class="capsule-specs">
+                  <li><strong>14 OZ</strong> Denim wash sâu từng đường chỉ</li>
+                  <li><strong>WIDE CUT</strong> Tôn dáng, phủ giày sneakers cực đẹp</li>
+                  <li><strong>2-LAYER</strong> Poly thể thao siêu nhẹ, nhanh khô</li>
+                </ul>
+                <button
+                  class="btn-outline capsule-jump-btn"
+                  data-cat="quan"
+                  type="button"
+                >
+                  <span>XEM DÒNG QUẦN (4 SẢN PHẨM)</span>
+                  <i class="ri-arrow-right-line"></i>
+                </button>
+              </div>
+            </article>
+
+            <!-- Capsule 03 -->
+            <article class="capsule-card reveal-block" data-capsule-cat="balo">
+              <div class="capsule-media">
+                <video
+                  class="capsule-video"
+                  src="assets/videos/p12-ad.mp4"
+                  autoplay
+                  muted
+                  loop
+                  playsinline
+                ></video>
+                <div class="capsule-index">03</div>
+              </div>
+              <div class="capsule-body">
+                <span class="spec-pill">CAPSULE 03 // TACTICAL GEAR</span>
+                <h3 class="capsule-title">POWERLOAD 900D SERIES</h3>
+                <p class="capsule-text">
+                  Biểu tượng làm nên tên tuổi DEGREY suốt một thập kỷ: Balo
+                  Powerload Canvas 900D Camo và Tarpaulin 900D chống thấm nước,
+                  khóa cài công nghiệp và ngăn chống sốc laptop 16 inch.
+                </p>
+                <ul class="capsule-specs">
+                  <li><strong>900D</strong> Tarpaulin &amp; Canvas chống nước mạnh</li>
+                  <li><strong>16&quot; LAPTOP</strong> Đệm lưng thoáng khí công thái học</li>
+                  <li><strong>MODULAR</strong> Khóa gài nhanh, dây đai chịu lực cao</li>
+                </ul>
+                <button
+                  class="btn-outline capsule-jump-btn"
+                  data-cat="balo"
+                  type="button"
+                >
+                  <span>XEM DÒNG BALO (2 SẢN PHẨM)</span>
+                  <i class="ri-arrow-right-line"></i>
+                </button>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================== BRAND DNA & BENTO METRICS ==================== -->
+      <section id="dna" class="dna-section section-pad">
+        <div class="container">
+          <div class="dna-bento reveal-block">
+            <div class="bento-card bento-large">
+              <span class="eyebrow-index">DEGREY DNA</span>
+              <h2 class="bento-title">
+                TỪ SÀI GÒN ĐẾN CỘNG ĐỒNG STREETWEAR TOÀN QUỐC.
+              </h2>
+              <p class="bento-desc">
+                Ra đời từ năm 2016, DEGREY kết hợp tinh thần tối giản đương đại
+                cùng công năng thực dụng trên từng đường cắt, từng khóa cài và
+                từng thước phim sản phẩm.
+              </p>
+              <div class="bento-metrics">
+                <div class="metric-item">
+                  <span class="metric-val" data-count="10">10+</span>
+                  <span class="metric-lbl">NĂM PHÁT TRIỂN</span>
+                </div>
+                <div class="metric-item">
+                  <span class="metric-val" data-count="12">12</span>
+                  <span class="metric-lbl">PHIM QUẢNG CÁO SP</span>
+                </div>
+                <div class="metric-item">
+                  <span class="metric-val">900D</span>
+                  <span class="metric-lbl">CHẤT LIỆU BIỂU TƯỢNG</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="bento-card bento-highlight">
+              <i class="ri-truck-line bento-icon"></i>
+              <h3>GIAO HỎA TỐC &amp; ĐỔI SIZE 7 NGÀY</h3>
+              <p>
+                Miễn phí vận chuyển toàn quốc cho đơn từ 1.000.000₫. Hỗ trợ kiểm
+                tra hàng và đổi size linh hoạt tại hệ thống cửa hàng DEGREY.
+              </p>
+              <div class="hotline-box">
+                <span class="mono-tag">HOTLINE 9:00 – 21:00</span>
+                <a href="tel:0705694058" class="hotline-num">0705 694 058</a>
+              </div>
+            </div>
+
+            <div class="bento-card bento-newsletter">
+              <span class="mono-tag">EARLY ACCESS // DROP ALERT</span>
+              <h3>NHẬN MÃ GIẢM 10% CHO DROP TIẾP THEO</h3>
+              <p>
+                Dùng ngay mã <strong>DEGREY2026</strong> trong giỏ hàng hoặc đăng
+                ký email để nhận thông báo các phiên bản Limited sớm nhất.
+              </p>
+              <form id="newsletter-form" class="newsletter-form">
+                <input
+                  type="email"
+                  required
+                  placeholder="Nhập email của bạn..."
+                  aria-label="Email nhận tin"
+                />
+                <button type="submit" class="btn-primary">ĐĂNG KÝ</button>
+              </form>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- ==================== BRUTALIST FOOTER ==================== -->
+    <footer class="site-footer">
+      <div class="container">
+        <div class="footer-top">
+          <div class="footer-col">
+            <div class="brand-mark">
+              <span class="brand-dot"></span>
+              <span class="brand-name">DEGREY</span>
+              <span class="brand-sub">VIETNAM</span>
+            </div>
+            <p class="footer-about">
+              Thương hiệu thời trang đường phố Việt Nam. Thiết kế gốc từ
+              degrey.vn — tái kiến trúc theo chuẩn trải nghiệm chuyển động &amp;
+              video quảng cáo tương tác FW26.
+            </p>
+          </div>
+          <div class="footer-col">
+            <h4>DANH MỤC</h4>
+            <a href="#catalog" class="footer-link" data-footer-cat="ao">Áo Waffle &amp; Mesh</a>
+            <a href="#catalog" class="footer-link" data-footer-cat="quan">Quần Athlete Denim</a>
+            <a href="#catalog" class="footer-link" data-footer-cat="balo">Balo Powerload 900D</a>
+            <a href="#ad-reels" class="footer-link">Thư viện 12 Video QC</a>
+          </div>
+          <div class="footer-col">
+            <h4>CHĂM SÓC KHÁCH HÀNG</h4>
+            <a href="tel:0705694058" class="footer-link">Hotline: 0705 694 058</a>
+            <span class="footer-link muted">Giờ hoạt động: 09:00 – 21:00</span>
+            <span class="footer-link muted">Hệ thống Flagship TP.HCM &amp; Online</span>
+            <a
+              href="https://degrey.vn/"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="footer-link"
+              >Website gốc degrey.vn ↗</a
+            >
+          </div>
+        </div>
+
+        <div class="footer-giant-wordmark" aria-hidden="true">DEGREY</div>
+
+        <div class="footer-bottom">
+          <span>© 2026 DEGREY VIETNAM — REDESIGN CONCEPT EXPERIENCE.</span>
+          <span class="mono-tag">LENIS • GSAP SCROLLTRIGGER • 13 HD AD FILMS</span>
+        </div>
+      </div>
+    </footer>
+
+    <!-- ==================== CINEMA PRODUCT VIDEO MODAL ==================== -->
+    <div
+      id="product-modal"
+      class="modal-overlay"
+      role="dialog"
+      aria-modal="true"
+      aria-hidden="true"
+    >
+      <div class="modal-backdrop" data-close-modal></div>
+      <div class="modal-shell">
+        <button
+          class="modal-close-btn"
+          type="button"
+          data-close-modal
+          aria-label="Đóng cửa sổ"
+        >
+          <i class="ri-close-line"></i>
+        </button>
+
+        <div class="modal-grid">
+          <div class="modal-media-col">
+            <div class="modal-media-stage">
+              <video
+                id="modal-video"
+                class="modal-video"
+                autoplay
+                muted
+                loop
+                playsinline
+                controls
+              ></video>
+              <img
+                id="modal-photo"
+                class="modal-photo hidden"
+                alt="Ảnh chi tiết sản phẩm"
+              />
+            </div>
+
+            <div class="modal-media-switch">
+              <button id="modal-tab-video" class="media-tab active" type="button">
+                <i class="ri-movie-2-fill"></i> VIDEO QUẢNG CÁO
+              </button>
+              <div id="modal-photo-thumbs" class="modal-photo-thumbs"></div>
+            </div>
+          </div>
+
+          <div class="modal-info-col">
+            <div class="reel-tags">
+              <span id="modal-badge" class="spec-pill">BEST SELLER</span>
+              <span id="modal-sku" class="mono-tag">SKU</span>
+            </div>
+            <h3 id="modal-title" class="modal-title"></h3>
+            <p id="modal-spec" class="reel-spec-line"></p>
+            <p id="modal-tagline" class="modal-tagline"></p>
+
+            <div class="reel-price-row">
+              <span id="modal-price" class="price-now"></span>
+              <span id="modal-compare" class="price-old"></span>
+              <span id="modal-discount" class="discount-tag"></span>
+            </div>
+
+            <div class="modal-size-block">
+              <span class="mini-label">CHỌN SIZE</span>
+              <div id="modal-sizes" class="size-pills"></div>
+            </div>
+
+            <div class="modal-perks">
+              <div><i class="ri-shield-check-line"></i> Chính hãng DEGREY Vietnam</div>
+              <div><i class="ri-refresh-line"></i> Hỗ trợ đổi size trong 7 ngày</div>
+              <div><i class="ri-truck-line"></i> Freeship đơn từ 1.000.000₫</div>
+            </div>
+
+            <div class="modal-cta-stack">
+              <button id="modal-add-cart" class="btn-primary full" type="button">
+                <i class="ri-shopping-bag-3-fill"></i>
+                <span>THÊM VÀO GIỎ HÀNG</span>
+              </button>
+              <a
+                id="modal-origin-link"
+                href="https://degrey.vn/"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn-outline full"
+              >
+                <span>XEM TRANG GỐC TRÊN DEGREY.VN</span>
+                <i class="ri-external-link-line"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ==================== SLIDE-OVER CART DRAWER ==================== -->
+    <div id="cart-drawer" class="drawer-overlay" aria-hidden="true">
+      <div class="drawer-backdrop" data-close-cart></div>
+      <aside class="drawer-panel" aria-label="Giỏ hàng">
+        <div class="drawer-header">
+          <div>
+            <span class="mono-tag">SHOPPING BAG</span>
+            <h3>GIỎ HÀNG DEGREY</h3>
+          </div>
+          <button
+            class="modal-close-btn static"
+            type="button"
+            data-close-cart
+            aria-label="Đóng giỏ hàng"
+          >
+            <i class="ri-close-line"></i>
+          </button>
+        </div>
+
+        <div class="shipping-meter">
+          <div id="shipping-text" class="shipping-text">
+            Mua thêm <strong>1.000.000₫</strong> để được <strong>MIỄN PHÍ GIAO HÀNG</strong>
+          </div>
+          <div class="shipping-bar-bg">
+            <div id="shipping-bar-fill" class="shipping-bar-fill"></div>
+          </div>
+        </div>
+
+        <div id="cart-items" class="cart-items"></div>
+
+        <div class="drawer-footer">
+          <div class="promo-row">
+            <input
+              id="promo-input"
+              type="text"
+              placeholder="Mã giảm giá (VD: DEGREY2026)"
+            />
+            <button id="promo-apply-btn" type="button" class="btn-outline small">
+              ÁP DỤNG
+            </button>
+          </div>
+          <div id="promo-status" class="promo-status"></div>
+
+          <div class="totals-box">
+            <div class="total-line">
+              <span>Tạm tính</span>
+              <span id="cart-subtotal">0₫</span>
+            </div>
+            <div class="total-line" id="cart-discount-line" style="display: none">
+              <span>Giảm giá (DEGREY2026 -10%)</span>
+              <span id="cart-discount-val" class="text-accent">-0₫</span>
+            </div>
+            <div class="total-line">
+              <span>Phí vận chuyển</span>
+              <span id="cart-shipping">30.000₫</span>
+            </div>
+            <div class="total-line grand">
+              <span>TỔNG THANH TOÁN</span>
+              <span id="cart-total">0₫</span>
+            </div>
+          </div>
+
+          <button id="checkout-btn" class="btn-primary full" type="button">
+            <span>ĐẶT HÀNG NGAY</span>
+            <i class="ri-arrow-right-line"></i>
+          </button>
+        </div>
+      </aside>
+    </div>
+
+    <!-- Toast Notification Stack -->
+    <div id="toast-container" class="toast-container" aria-live="polite"></div>
+
+    <!-- Libraries: Lenis + GSAP + ScrollTrigger -->
+    <script src="https://unpkg.com/lenis@1.1.20/dist/lenis.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+
+    <!-- Generated Real Degrey Products Data -->
+    <script src="products-data.js"></script>
+    <script src="app.js"></script>
+  </body>
+</html>
